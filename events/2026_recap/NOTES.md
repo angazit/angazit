@@ -16,3 +16,9 @@
 - Noah's Ark (violin painting, table clip) and the bar mitzvah table come from the 720p Draft 2 preview. The full Noah's Ark video is over the Drive connector's 10 MB limit; replace with the originals for the final.
 - Spelling "colour" (UK) or "color" (US).
 - Photo and video credits for every event.
+
+## v2: "2026, one year, all of this" (34.2 s, 100 BPM, silent)
+Anna asked for a version where the year looks fuller. Script: `make_recap_v2.py`.
+- 10-picture fast opening (0.3 s each), zoom out to a wall of 16 pictures with the title, 7 labelled chapters of 2.4 s, a 3.6 s pause on The Jaffa's blue ceiling, a wall of 25, zoom into the portrait, logo.
+- Real 2026 events only: 7 events, several crops of each. No event count on screen until Anna or Elki confirms the number.
+- Same exclusions and checks as v1. To add an event: one chapter in `CH`, its pictures in `BURST` / `WALL_A` / `WALL_B`.
