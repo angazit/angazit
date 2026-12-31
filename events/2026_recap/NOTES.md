@@ -32,3 +32,6 @@ Built from the event folders Anna made in Drive. Script: `make_recap_v3.py`. The
 
 ## v5: slower (51 s, 100 BPM, silent)
 Anna asked for a slower pace. Script: `make_recap_v5.py`. Same eight events and places; opening pictures 0.6 s, chapter pictures 1.5 to 1.8 s, soft 0.3 s fades. Printable storyboard: `make_storyboard.py <video> <out.pdf>`. Video and PDF go to Anna directly, not into this public repo.
+
+## v6: Anna's notes (71.7 s, 100 BPM, silent)
+Title "Imagination had rather a busy year"; "The Art of the Unexpected" under Elki on Stage; whole flower arch and whole aisle; Peninsula goes from the room drawing to the real star table, then artwork, dance floor and long table; more Mexican, Chagall and Jaffa pictures; the blue ceiling is replaced by the full Jaffa hall (client's projected name painted out); the second picture wall is gone. Scripts: `prep_v6.py`, then `make_recap_v6.py`. The Chagall wave and table clips come from a small preview: replace them when the full event video is available.
