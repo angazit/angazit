@@ -47,3 +47,10 @@ Printable storyboard: `make_storyboard_v8.py <media_dir> <video> <out.pdf>` (eve
 
 ## v9: Savoy group without black, new Chagall picture (about 81 s)
 Anna's notes on the v8 storyboard. Picture 28: the whole group photo now sits above the wide photo of Elki speaking (real photos only; the old picture 30 used the same photo, so it is gone). Picture 39 is the team making the flowers (a plastic bottle was painted out). Scripts: `prep_v9.py`, `make_recap_v9.py`, `make_storyboard_v9.py`.
+
+## v10: movement instead of still cards (about 86 s)
+Anna did not like the v9 stacked Savoy picture, the team photo, or the still party artwork on black. Do not stack portraits of people or put pictures on black cards again.
+- Party artwork: full screen with the records spinning, then it turns and lands exactly on the real dance floor in the room photo (`ARTFLOOR`).
+- Savoy: the group photo fills the screen and the camera glides along it (`PAN`); Elki speaking is back as its own picture.
+- Chagall: one sweep across the whole painted wall, from the chandelier to the violinist, replaces the table close-up and the team photo.
+Scripts: `prep_v6.py`, `prep_v8.py`, `prep_v10.py`, `make_recap_v10.py`, `make_storyboard_v10.py`.
