@@ -26,6 +26,6 @@ Anna asked for a version where the year looks fuller. Script: `make_recap_v2.py`
 ## v3: eight events, each with its place (36.6 s, 100 BPM, silent)
 Built from the event folders Anna made in Drive. Script: `make_recap_v3.py`. The Lilac Wedding is out (not in the folders).
 - Fast opening, wall of 16 with the title, 8 chapters of 2.4 s (event name + place), blue ceiling, wall of 25, Elki's portrait, logo.
-- The video and storyboard are NOT in this repo: the repo is public and some pictures still need an okay.
-- Before posting: photographer's okay for Reading 3 (his signature and a credit are on screen). Event names and places confirmed by Anna.
+- The video and storyboard are NOT in this repo: the repo is public so finished videos go to Anna directly.
+- Anna confirmed that Eyal Gaziel is fine with the Reading 3 photos; his signature and credit stay on screen. The v4 render adds the Mexican birthday's place (Riverside, Tel Aviv). Anna adds the song in Instagram. Event names and places confirmed by Anna.
 - Kept out: family and couple photos, the bar mitzvah boy's name, projected client names, another account's Savoy video.

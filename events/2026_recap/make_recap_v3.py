@@ -31,7 +31,7 @@ BURST = ["arch","stage","chili","bar","blue","star","elkichagall","orchidclose",
 CH = [ # (event, place, [(picture, beats, end-zoom factor)])   VID:n = moving clip from the bar mitzvah film, first frame n
  ("Wedding by the Sea",  "KOCHAV HAYAM, CAESAREA",     [("kochav",1.5,1.08),("arch",1.5,1.07),("archflowers",1,1.05)]),
  ("Bar Mitzvah",         "THE PENINSULA, LONDON",      [("VID:1124",1.5,1),("star",1.5,1.08),("VID:1",1,1)]),
- ("Mexican Birthday",    "",                           [("DUO:chili:bowl",1.5,1),("vases",1.5,1.07),("DUO:row:lake",1,1)]),
+ ("Mexican Birthday",    "RIVERSIDE, TEL AVIV",                           [("DUO:chili:bowl",1.5,1),("vases",1.5,1.07),("DUO:row:lake",1,1)]),
  ("Corporate Gala",      "CIPRIANI 42ND STREET, NEW YORK",[("palm",1,1.05),("lounge",1,1.05),("bar",1,1.05),("fabric",1,1.05)]),
  ("Elki on Stage",       "THE SAVOY, LONDON",          [("stage",1.5,1.08),("talk",1,1.05),("dress",1.5,1.06)]),
  ("50th Birthday",       "READING 3, TEL AVIV",        [("TRIO:reading_door:reading_lounge:reading_books",2,1),("TRIO:reading_bar:reading_books:reading_door",2,1)]),
