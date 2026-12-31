@@ -22,3 +22,10 @@ Anna asked for a version where the year looks fuller. Script: `make_recap_v2.py`
 - 10-picture fast opening (0.3 s each), zoom out to a wall of 16 pictures with the title, 7 labelled chapters of 2.4 s, a 3.6 s pause on The Jaffa's blue ceiling, a wall of 25, zoom into the portrait, logo.
 - Real 2026 events only: 7 events, several crops of each. No event count on screen until Anna or Elki confirms the number.
 - Same exclusions and checks as v1. To add an event: one chapter in `CH`, its pictures in `BURST` / `WALL_A` / `WALL_B`.
+
+## v3: eight events, each with its place (36.6 s, 100 BPM, silent)
+Built from the event folders Anna made in Drive. Script: `make_recap_v3.py`. The Lilac Wedding is out (not in the folders).
+- Fast opening, wall of 16 with the title, 8 chapters of 2.4 s (event name + place), blue ceiling, wall of 25, Elki's portrait, logo.
+- The video and storyboard are NOT in this repo: the repo is public and some pictures still need an okay.
+- Before posting: photographer's okay for Reading 3 (his signature and a credit are on screen); confirm the event names and places.
+- Kept out: family and couple photos, the bar mitzvah boy's name, projected client names, another account's Savoy video.
