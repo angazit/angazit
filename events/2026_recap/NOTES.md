@@ -29,3 +29,6 @@ Built from the event folders Anna made in Drive. Script: `make_recap_v3.py`. The
 - The video and storyboard are NOT in this repo: the repo is public so finished videos go to Anna directly.
 - Anna confirmed that Eyal Gaziel is fine with the Reading 3 photos; his signature and credit stay on screen. The v4 render adds the Mexican birthday's place (Riverside, Tel Aviv). Anna adds the song in Instagram. Event names and places confirmed by Anna.
 - Kept out: family and couple photos, the bar mitzvah boy's name, projected client names, another account's Savoy video.
+
+## v5: slower (51 s, 100 BPM, silent)
+Anna asked for a slower pace. Script: `make_recap_v5.py`. Same eight events and places; opening pictures 0.6 s, chapter pictures 1.5 to 1.8 s, soft 0.3 s fades. Printable storyboard: `make_storyboard.py <video> <out.pdf>`. Video and PDF go to Anna directly, not into this public repo.
