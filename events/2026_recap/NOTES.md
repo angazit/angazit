@@ -35,3 +35,10 @@ Anna asked for a slower pace. Script: `make_recap_v5.py`. Same eight events and 
 
 ## v6: Anna's notes (71.7 s, 100 BPM, silent)
 Title "Imagination had a rather busy year" (wording corrected by Anna; that render is v7, same script); "The Art of the Unexpected" under Elki on Stage; whole flower arch and whole aisle; Peninsula goes from the room drawing to the real star table, then artwork, dance floor and long table; more Mexican, Chagall and Jaffa pictures; the blue ceiling is replaced by the full Jaffa hall (client's projected name painted out); the second picture wall is gone. Scripts: `prep_v6.py`, then `make_recap_v6.py`. The Chagall wave and table clips come from a small preview: replace them when the full event video is available.
+
+## v8: whole Mexican photos, new Reading 3, Chagall room first (about 81 s, 100 BPM, silent)
+Scripts: `prep_v6.py`, `prep_v8.py`, then `make_recap_v8.py`.
+- Mexican: opens on the two musicians from the party Reel; photos are shown whole, no longer cut to half height. Check whether the musicians were filmed at the event or are stock footage.
+- Reading 3: the four small photos are replaced by moving shots from Eyal Gaziel's film (room, red tables, orchids, berries and candle). The crop leaves out the corner signature, so his name is in the label.
+- Chagall: flower wave first, then the table in motion, a moving close-up of the flowers, the violin wall with candles, Elki, the menorah painting.
+- Event names now leave after the first one or two pictures. Small clips and photos were sharpened with Real-ESRGAN; originals are still better if they turn up.
