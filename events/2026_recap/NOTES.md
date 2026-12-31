@@ -54,3 +54,6 @@ Anna did not like the v9 stacked Savoy picture, the team photo, or the still par
 - Savoy: the group photo fills the screen and the camera glides along it (`PAN`); Elki speaking is back as its own picture.
 - Chagall: one sweep across the whole painted wall, from the chandelier to the violinist, replaces the table close-up and the team photo.
 Scripts: `prep_v6.py`, `prep_v8.py`, `prep_v10.py`, `make_recap_v10.py`, `make_storyboard_v10.py`.
+
+## v11: smooth start of the 50th birthday
+The room clip began with 6 film frames from another camera angle (a visible jump under the title), and the candle clip ended with one. Both are left out (`KEEP`). The dissolve into the room is 0.7 s and its title fades in slightly later (`SOFT`). Everything else is as v10; the v10 storyboard still applies. After cutting a clip, check the frame-to-frame difference for a spike.
