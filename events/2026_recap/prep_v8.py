@@ -39,6 +39,7 @@ def clip(name,film,start,n,crop,sr=True):       # crop = x, y, w, h in the film
     print(name,len(f),flush=True)
 if __name__=="__main__":
     for k in ("lake","chili","bowl","table","row","vases"): im=up(Image.open(f"{M}/mx_{k}.png")); im.resize((1440,round(1440*im.height/im.width)),Image.LANCZOS).save(f"{M}/mxs_{k}.jpg",quality=95)
+    Image.open(f"{M}/savoy_talk.jpg").convert("RGB").crop((0,250,1230,1185)).save(f"{M}/savoy_low.jpg",quality=95)      # Elki speaking, for under the group photo (v9)
     # Reading 3: 848x478 film, 25 fps; a 9:16 window that leaves out the corner logos
     for n,s,c,x in (("r3_tables",25.6,60,310),("r3_orchid",1.72,40,420),("r3_candle",10.3,37,350),("r3_green",8.16,22,165),("r3_red",30.4,42,118)): clip(n,"reading3",s,c,(x,0,268,476))
     clip("r3_room","reading3",12.6,42,(350,0,268,476))

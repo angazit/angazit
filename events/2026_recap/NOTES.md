@@ -44,3 +44,6 @@ Scripts: `prep_v6.py`, `prep_v8.py`, then `make_recap_v8.py`.
 - Event names now leave after the first one or two pictures. Small clips and photos were sharpened with Real-ESRGAN; originals are still better if they turn up.
 
 Printable storyboard: `make_storyboard_v8.py <media_dir> <video> <out.pdf>` (every picture numbered; the PDF goes to Anna directly).
+
+## v9: Savoy group without black, new Chagall picture (about 81 s)
+Anna's notes on the v8 storyboard. Picture 28: the whole group photo now sits above the wide photo of Elki speaking (real photos only; the old picture 30 used the same photo, so it is gone). Picture 39 is the team making the flowers (a plastic bottle was painted out). Scripts: `prep_v9.py`, `make_recap_v9.py`, `make_storyboard_v9.py`.
