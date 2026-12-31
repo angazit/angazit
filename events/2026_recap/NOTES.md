@@ -42,3 +42,5 @@ Scripts: `prep_v6.py`, `prep_v8.py`, then `make_recap_v8.py`.
 - Reading 3: the four small photos are replaced by moving shots from Eyal Gaziel's film (room, red tables, orchids, berries and candle). The crop leaves out the corner signature, so his name is in the label.
 - Chagall: flower wave first, then the table in motion, a moving close-up of the flowers, the violin wall with candles, Elki, the menorah painting.
 - Event names now leave after the first one or two pictures. Small clips and photos were sharpened with Real-ESRGAN; originals are still better if they turn up.
+
+Printable storyboard: `make_storyboard_v8.py <media_dir> <video> <out.pdf>` (every picture numbered; the PDF goes to Anna directly).
