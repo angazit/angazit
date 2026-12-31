@@ -144,7 +144,7 @@ def layer(kind,txt):
         if txt in CREDIT: caps(1516+dy,CREDIT[txt],38,1)
     a=L.split()[3]; band=Image.new("L",(1,H)); band.putdata([int(pk*math.exp(-((k-yc)/r)**2)) for k in range(H)]); band=band.resize((W,H))
     sh=Image.new("RGBA",(W,H),(92,62,30,0) if txt=="Wedding by the Sea" else (12,8,6,0)); sh.putalpha(ImageChops.lighter(band,a.filter(ImageFilter.GaussianBlur(10)).point(lambda v:int(v*.75)))); return Image.alpha_composite(sh,L)
-TX=[(t0+1.6*B,t1,("title","Imagination had/rather a busy year"),.35)]+[(a,b,("lab",n),.15) for a,b,n in LAB]
+TX=[(t0+1.6*B,t1,("title","Imagination had a/rather busy year"),.35)]+[(a,b,("lab",n),.15) for a,b,n in LAB]
 def frame(t):
     f=base(t)
     for a,b,arg,fd in TX:
