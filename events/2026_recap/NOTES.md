@@ -90,3 +90,5 @@ Only change: a white strip at the top of the books close-up, and 2-3 px black st
 Anna found Resolutions too slow; `add_music_v2.py` makes two upbeat versions (details and licences in its header). Option 1 is 100 BPM and on the cuts; option 2 is 120 BPM, beat meets the cut grid every 3 s, last hit on the logo.
 
 Anna found music1/2 boring too. `make_music.py` makes original tracks (ACE-Step 1.5 XL turbo, MIT, commercial use allowed by its makers; about 3 min a track on CPU), `add_music_v3.py` puts two on the recap as music3 (anthem, seed 1) and music4 (pop, seed 12).
+
+Anna chose the music herself: 'Motivational Success' by AtlasAudio (Pixabay 647564, mp3 in her Drive). `add_music_v4.py` makes the final video, elki_2026_recap_v16_final.mp4. The older music scripts are superseded.
