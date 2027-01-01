@@ -1,11 +1,11 @@
 """FINAL soundtrack, chosen by Anna: 'Motivational Success' by AtlasAudio (Pixabay 647564; file in her Drive, not in the repo). Pictures copied untouched.
     python3 add_music_v4.py <silent.mp4> <music_dir with atlas.mp3> <out_dir>
 Played 1% faster (99 -> 100 pulses/min; 3 pulses = one bar, accents within 0.08 s of the cuts). Full band lands on the first event (7.8 s);
-half of the quiet middle phrase (7.2 s) is taken out at 43.7 s; last big hit 101.3 s, fading smoothly from 99.3 s to silence under the logo.
+half of the quiet middle phrase (7.2 s) is taken out at 43.7 s; last big hit 101.3 s, fading smoothly from 96.5 s to silence at 102.0 s (1:42, asked by Anna); the logo is silent.
 Parts are (from, to, gain dB) in seconds of the sped-up track."""
 import sys,subprocess,re,numpy as np
 V,MD,OUT=sys.argv[1:4]; SR=48000; LEN=104.4; X=.03
-T={"final":("atlas.mp3",[(9.434,53.132,0),(60.332,125,0)],(99.3,4.9))}
+T={"final":("atlas.mp3",[(9.434,53.132,0),(60.332,125,0)],(96.5,5.5))}
 FI=3.5; LUFS=-25       # seconds of fade-in; overall loudness, kept low because Anna found -16 and -21 too strong
 SOFT="lowshelf=f=130:g=-5,equalizer=f=3000:t=q:w=0.9:g=-6,highshelf=f=4500:g=-8,lowpass=f=9000:p=1,acompressor=threshold=-28dB:ratio=3:attack=2:release=150:knee=6"   # gentler tone: less boom and edge
 DRUMS=-9       # dB on the drum hits only
