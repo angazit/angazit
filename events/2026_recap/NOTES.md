@@ -68,3 +68,9 @@ Anna's notes of 1 January. Scripts: `prep_v6.py`, `prep_v8.py`, `prep_v10.py`, `
 - Reading 3: only photos, none from the film. Faces in the frames behind the red table are blurred.
 - Chagall: two pictures from screen photos stand in until the video with the event photos can be read (43 MB, over the 10 MB download limit).
 - Elki does not need to be in every event.
+
+## v13: eight sharp Chagall photos (about 104 s)
+Anna's notes on the v12 storyboard. Scripts as v12 plus `prep_v13.py`, `make_recap_v13.py` (`--part k n` renders one piece), `make_storyboard_v13.py`.
+- Out: the couple photo, the jar with chilies, the single red flowers, the berries.
+- Reading 3: the whole library (glide), then the books close; the orchids from the film are the one film shot, at Anna's request.
+- Chagall: only photos from the new set ("ori-" files): room, team member with the logo T-shirt, Elki, wave, violinist, candles, ark, flowers. The place cards and the screen with the child's initials are left out of the crops.
