@@ -77,3 +77,6 @@ Anna's notes on the v12 storyboard. Scripts as v12 plus `prep_v13.py`, `make_rec
 
 ## v14
 Only change: at the gala the fabric portrait comes second, after the tables and arches (Anna's note on the v13 storyboard).
+
+## v15
+Only change: no photographer name in the Reading 3 title (Anna's request).
