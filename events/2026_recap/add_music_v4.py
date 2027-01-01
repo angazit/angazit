@@ -1,11 +1,11 @@
 """FINAL soundtrack, chosen by Anna: 'Motivational Success' by AtlasAudio (Pixabay 647564; file in her Drive, not in the repo). Pictures copied untouched.
     python3 add_music_v4.py <silent.mp4> <music_dir with atlas.mp3> <out_dir>
 Played 1% faster (99 -> 100 pulses/min; 3 pulses = one bar, accents within 0.08 s of the cuts). Full band lands on the first event (7.8 s);
-half of the quiet middle phrase (7.2 s) is taken out at 43.7 s; last big hit 101.3 s, fading smoothly from 96.5 s to silence at 102.0 s (1:42, asked by Anna); the logo is silent.
+half of the quiet middle phrase (7.2 s) is taken out at 43.7 s; last big hit 101.3 s, then the song pauses: the music stops dead there, 102.0 s (1:42, asked by Anna: no fade-out); the logo is silent.
 Parts are (from, to, gain dB) in seconds of the sped-up track."""
 import sys,subprocess,re,numpy as np
 V,MD,OUT=sys.argv[1:4]; SR=48000; LEN=104.4; X=.03
-T={"final":("atlas.mp3",[(9.434,53.132,0),(60.332,125,0)],(96.5,5.5))}
+T={"final":("atlas.mp3",[(9.434,53.132,0),(60.332,125,0)],(101.92,.08))}
 FI=3.5; LUFS=-25       # seconds of fade-in; overall loudness, kept low because Anna found -16 and -21 too strong
 SOFT="lowshelf=f=130:g=-5,equalizer=f=3000:t=q:w=0.9:g=-6,highshelf=f=4500:g=-8,lowpass=f=9000:p=1,acompressor=threshold=-28dB:ratio=3:attack=2:release=150:knee=6"   # gentler tone: less boom and edge
 DRUMS=-9       # dB on the drum hits only
@@ -24,7 +24,7 @@ for name,(f,parts,(fs,fd)) in T.items():
         if i: s[:k]*=np.sin(np.linspace(0,np.pi/2,k))[:,None]
         if i<len(parts)-1: s[-k:]*=np.cos(np.linspace(0,np.pi/2,k))[:,None]
         p=pos-(k if i else 0); m=min(len(s),len(o)-p); o[p:p+m]+=s[:m]; pos=p+len(s); print(name,"part",i+1,"ends at %.2f s"%(pos/SR))
-    t=np.arange(len(o))/SR; o*=(np.sin(np.pi/2*np.clip(t/FI,0,1))**2*np.cos(np.pi/2*np.clip((t-fs)/fd,0,1))**2)[:,None]      # smooth fade in and out
+    t=np.arange(len(o))/SR; o*=(np.sin(np.pi/2*np.clip(t/FI,0,1))**2*np.cos(np.pi/2*np.clip((t-fs)/fd,0,1))**2)[:,None]      # smooth fade in; the end is only long enough to avoid a click
     raw=o.astype("<f4").tobytes(); IN=["-f","f32le","-ar",str(SR),"-ac","2","-i","-"]
     r=subprocess.run(["ffmpeg","-hide_banner",*IN,"-af","ebur128=peak=true","-f","null","-"],input=raw,capture_output=True).stderr.decode(); I=float(re.findall(r"I:\s+(-?[\d.]+) LUFS",r)[-1])
     subprocess.run(["ffmpeg","-y","-v","error","-i",V,*IN,"-map","0:v","-map","1:a","-c:v","copy","-af",f"volume={LUFS-I:.2f}dB,alimiter=limit=0.82:level=false:attack=3:release=60","-c:a","aac","-b:a","256k","-movflags","+faststart",f"{OUT}/elki_2026_recap_v16_{name}.mp4"],input=raw,check=True); print(name,"gain %.1f dB"%(LUFS-I))
