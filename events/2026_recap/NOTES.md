@@ -57,3 +57,14 @@ Scripts: `prep_v6.py`, `prep_v8.py`, `prep_v10.py`, `make_recap_v10.py`, `make_s
 
 ## v11: smooth start of the 50th birthday
 The room clip began with 6 film frames from another camera angle (a visible jump under the title), and the candle clip ended with one. Both are left out (`KEEP`). The dissolve into the room is 0.7 s and its title fades in slightly later (`SOFT`). Everything else is as v10; the v10 storyboard still applies. After cutting a clip, check the frame-to-frame difference for a spike.
+
+## v12: small plain titles, no film stills at the 50th birthday, no stacked photos (about 102 s)
+Anna's notes of 1 January. Scripts: `prep_v6.py`, `prep_v8.py`, `prep_v10.py`, `prep_v12.py`, `make_recap_v12.py`, `make_storyboard_v12.py`.
+- All lettering is now Jost (free font, OFL licence), small, low on the left, with a shadow only behind the words. No script on screen: the photo comes first.
+- Sea wedding: empty seats first, then the seated guests; the couple and the pearl flowers are new. Family okay for the couple photo is still open.
+- Peninsula: the long table takes the place of the moving star table.
+- Mexican 80th Birthday: no photo pairs any more; Frida follows the chili bowl. She is a painting, so check the rights before publishing.
+- Cipriani: no lounge; hats, cigar lady, flowers, band and drums are new. Performers' permission is still open.
+- Reading 3: only photos, none from the film. Faces in the frames behind the red table are blurred.
+- Chagall: two pictures from screen photos stand in until the video with the event photos can be read (43 MB, over the 10 MB download limit).
+- Elki does not need to be in every event.
