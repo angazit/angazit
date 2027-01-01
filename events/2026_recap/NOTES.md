@@ -80,3 +80,6 @@ Only change: at the gala the fabric portrait comes second, after the tables and 
 
 ## v15
 Only change: no photographer name in the Reading 3 title (Anna's request).
+
+## v16
+Only change: a white strip at the top of the books close-up, and 2-3 px black strips on the star table and dance floor pictures, are removed (`EDGE`).
