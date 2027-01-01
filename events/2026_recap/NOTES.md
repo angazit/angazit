@@ -88,3 +88,5 @@ Only change: a white strip at the top of the books close-up, and 2-3 px black st
 `add_music.sh` puts 'Resolutions' by Scott Buckley (CC-BY 4.0, www.scottbuckley.com.au, credit required) on v16. The track is 100 BPM like the edit; one uncut stretch from 177.83 s. The song Anna first liked is a label release with no licence found, so it was not used.
 
 Anna found Resolutions too slow; `add_music_v2.py` makes two upbeat versions (details and licences in its header). Option 1 is 100 BPM and on the cuts; option 2 is 120 BPM, beat meets the cut grid every 3 s, last hit on the logo.
+
+Anna found music1/2 boring too. `make_music.py` makes original tracks (ACE-Step 1.5 XL turbo, MIT, commercial use allowed by its makers; about 3 min a track on CPU), `add_music_v3.py` puts two on the recap as music3 (anthem, seed 1) and music4 (pop, seed 12).
