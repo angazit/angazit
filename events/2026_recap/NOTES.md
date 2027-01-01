@@ -74,3 +74,6 @@ Anna's notes on the v12 storyboard. Scripts as v12 plus `prep_v13.py`, `make_rec
 - Out: the couple photo, the jar with chilies, the single red flowers, the berries.
 - Reading 3: the whole library (glide), then the books close; the orchids from the film are the one film shot, at Anna's request.
 - Chagall: only photos from the new set ("ori-" files): room, team member with the logo T-shirt, Elki, wave, violinist, candles, ark, flowers. The place cards and the screen with the child's initials are left out of the crops.
+
+## v14
+Only change: at the gala the fabric portrait comes second, after the tables and arches (Anna's note on the v13 storyboard).
