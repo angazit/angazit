@@ -6,7 +6,7 @@ Parts are (from, to, gain dB) in seconds of the sped-up track."""
 import sys,subprocess,re,numpy as np
 V,MD,OUT=sys.argv[1:4]; SR=48000; LEN=104.4; X=.03
 T={"final":("atlas.mp3",[(9.434,53.132,0),(60.332,125,0)],(99.3,4.9))}
-FI=3.5; LUFS=-16       # seconds of fade-in; overall loudness, a little softer than usual (-14)
+FI=3.5; LUFS=-21       # seconds of fade-in; overall loudness, kept low because Anna found -16 too loud
 def load(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af","aresample=44100,asetrate=44100*100/99,aresample=48000","-ac","2","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)
 for name,(f,parts,(fs,fd)) in T.items():
     y=load(f"{MD}/{f}"); o=np.zeros((int(LEN*SR),2),"f4"); pos=0
