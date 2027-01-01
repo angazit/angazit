@@ -85,4 +85,4 @@ Only change: no photographer name in the Reading 3 title (Anna's request).
 Only change: a white strip at the top of the books close-up, and 2-3 px black strips on the star table and dance floor pictures, are removed (`EDGE`).
 
 ## Music
-`add_music.sh` puts 'Resolutions' by Scott Buckley (CC-BY 4.0, www.scottbuckley.com.au, credit required) on v16. The track is 100 BPM like the edit; one uncut stretch from 178.0 s. The song Anna first liked is a label release with no licence found, so it was not used.
+`add_music.sh` puts 'Resolutions' by Scott Buckley (CC-BY 4.0, www.scottbuckley.com.au, credit required) on v16. The track is 100 BPM like the edit; one uncut stretch from 177.83 s. The song Anna first liked is a label release with no licence found, so it was not used.
