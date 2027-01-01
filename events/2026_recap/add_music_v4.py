@@ -7,10 +7,17 @@ import sys,subprocess,re,numpy as np
 V,MD,OUT=sys.argv[1:4]; SR=48000; LEN=104.4; X=.03
 T={"final":("atlas.mp3",[(9.434,53.132,0),(60.332,125,0)],(99.3,4.9))}
 FI=3.5; LUFS=-25       # seconds of fade-in; overall loudness, kept low because Anna found -16 and -21 too strong
-SOFT="lowshelf=f=130:g=-4,equalizer=f=3000:t=q:w=0.9:g=-4,highshelf=f=5500:g=-6,acompressor=threshold=-26dB:ratio=3:attack=2:release=120:knee=6"   # gentler tone: less boom, edge and drum punch
+SOFT="lowshelf=f=130:g=-5,equalizer=f=3000:t=q:w=0.9:g=-6,highshelf=f=4500:g=-8,lowpass=f=9000:p=1,acompressor=threshold=-28dB:ratio=3:attack=2:release=150:knee=6"   # gentler tone: less boom and edge
+DRUMS=-9       # dB on the drum hits only
+def calm(y):   # split steady notes from short hits (median filtering) and turn the hits down
+    from scipy.signal import stft,istft; from scipy.ndimage import median_filter as mf; k=10**(DRUMS/20); out=[]
+    for c in y.T:
+        _,_,Z=stft(c,SR,nperseg=4096,noverlap=3072); A=np.abs(Z); h=mf(A,(1,19))**2; p=mf(A,(19,1))**2; m=h/(h+p+1e-12)
+        out.append(istft(Z*(m+(1-m)*k),SR,nperseg=4096,noverlap=3072)[1][:len(c)])
+    return np.stack(out,1).astype("f4")
 def load(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af","aresample=44100,asetrate=44100*100/99,aresample=48000,"+SOFT,"-ac","2","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)
 for name,(f,parts,(fs,fd)) in T.items():
-    y=load(f"{MD}/{f}"); o=np.zeros((int(LEN*SR),2),"f4"); pos=0
+    y=calm(load(f"{MD}/{f}")); o=np.zeros((int(LEN*SR),2),"f4"); pos=0
     for i,(a,b,g) in enumerate(parts):
         pre=X if i else 0; n0=int((a-pre-.012)*SR); n1=min(int((b-.012)*SR),len(y)); s=y[n0:n1]*10**(g/20)     # joins sit just before the beat
         k=int(X*SR); s=s.copy()
